@@ -88,7 +88,7 @@ Finally, for the queued signals to be executed in the background, you must run a
 
 ```bash
 # To run the background worker
-python manage.py runtasksworker
+python manage.py db_worker
 ```
 
 ---
